@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Bangla Emotion",
+    "slug": "bangla-emotion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "com.yourteam.banglaemotion", "permissions": ["RECORD_AUDIO"] },
+    "ios": { "bundleIdentifier": "com.yourteam.banglaemotion" },
+    "plugins": [
+      ["expo-audio", { "microphonePermission": "Allow $(PRODUCT_NAME) to use the microphone to detect emotion." }]
+    ]
+  }
+}

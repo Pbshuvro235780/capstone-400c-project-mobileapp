@@ -1,0 +1,5 @@
+# Caddy = automatic HTTPS (Let's Encrypt). {$DOMAIN} comes from .env
+{$DOMAIN} {
+    encode gzip
+    reverse_proxy frontend:80
+}
